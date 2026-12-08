@@ -1,0 +1,25 @@
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset folders (shared through Google Drive)
+dataset/
+preprocessed_data/
+data_splits/
+augmented_training_data/
+
+# Model weights
+*.pth
+*.pt
+
+# Environment variables
+.env
