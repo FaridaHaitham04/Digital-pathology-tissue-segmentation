@@ -11,6 +11,9 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+# Generated model outputs
+Models/outputs/
+
 # Dataset folders (shared through Google Drive)
 dataset/
 preprocessed_data/
