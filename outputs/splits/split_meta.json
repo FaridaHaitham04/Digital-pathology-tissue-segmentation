@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "n_folds": 5,
+  "val_folds": 5,
+  "total_images": 2226,
+  "total_groups": 353,
+  "sizes": {
+    "train": 1424,
+    "validation": 356,
+    "test": 446
+  },
+  "fractions": {
+    "train": 0.6397,
+    "validation": 0.1599,
+    "test": 0.2004
+  },
+  "fingerprint": {
+    "train": "2064f47c5faf9849",
+    "validation": "952aabed2974aae4",
+    "test": "48b78a7361b20cf2"
+  },
+  "class_counts": {
+    "test": {
+      "Adenocarcinoma": 159,
+      "High-grade IN": 37,
+      "Low-grade IN": 128,
+      "Normal": 14,
+      "Polyp": 95,
+      "Serrated adenoma": 13
+    },
+    "train": {
+      "Adenocarcinoma": 509,
+      "High-grade IN": 119,
+      "Low-grade IN": 407,
+      "Normal": 50,
+      "Polyp": 303,
+      "Serrated adenoma": 36
+    },
+    "validation": {
+      "Adenocarcinoma": 127,
+      "High-grade IN": 30,
+      "Low-grade IN": 102,
+      "Normal": 12,
+      "Polyp": 76,
+      "Serrated adenoma": 9
+    }
+  }
+}
